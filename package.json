@@ -1,0 +1,23 @@
+{
+  "name": "sodash-shuvo",
+  "version": "1.2.5",
+  "main": "./src/index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [
+    "sodash",
+    "npm package",
+    "shuvo",
+    "sodash-shuvo"
+  ],
+  "bin": {
+    "sodash-shuvo": "./src/index.js"
+  },
+  "author": "Shuvo Chandra Das",
+  "license": "ISC",
+  "description": "This is a simple real-world npm package named sodash-shuvo. It's like lodash but created by Shuvo.",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
